@@ -1,6 +1,6 @@
 {
   "AAPL": {
-    "buy": false,
+    "buy": true,
     "short": false
   },
   "MSFT": {
