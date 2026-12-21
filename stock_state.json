@@ -109,7 +109,7 @@
   },
   "IONQ": {
     "buy": false,
-    "short": true
+    "short": false
   },
   "RKLB": {
     "buy": false,
